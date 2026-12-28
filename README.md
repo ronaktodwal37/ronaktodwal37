@@ -11,7 +11,7 @@
 ---
 
 # 💫 About Me:
-I'm a passionate Full Stack Web Developer focused on building modern, responsive, and user-friendly web applications.<br><br>I enjoy turning ideas into practical digital solutions through clean code, thoughtful UI/UX, and continuous learning.<br><br>- 🔭 Currently working on **Full Stack Web Development Projects**<br>- 🌱 Learning **MERN Stack, Java, Data Structures & Algorithms**<br>- 💡 Interested in **Web Development, AI-Powered Applications, and Problem Solving**<br>- 👯 Open to collaborating on **Open Source and Innovative Projects**<br>- 🤝 Looking for opportunities to contribute, learn, and grow with experienced developers<br>- 💬 Ask me about **React, JavaScript, HTML, CSS, and Java**<br>- 📫 Reach me at: **[Your Email Address]**<br>- ⚡ Fun fact: I enjoy transforming complex problems into simple, user-friendly solutions.
+I'm a passionate MERN Stack Web Developer focused on building modern, responsive, and user-friendly web applications.<br><br>I enjoy turning ideas into practical digital solutions through clean code, thoughtful UI/UX, and continuous learning.<br><br>- 🔭 Currently working on **Full Stack Web Development Projects**<br>- 🌱 Learning **MERN Stack, Java, Data Structures & Algorithms**<br>- 💡 Interested in **Web Development, AI-Powered Applications, and Problem Solving**<br>- 👯 Open to collaborating on **Open Source and Innovative Projects**<br>- 🤝 Looking for opportunities to contribute, learn, and grow with experienced developers<br>- 💬 Ask me about **React, JavaScript, HTML, CSS, and Java**<br>- 📫 Reach me at: **[Your Email Address]**<br>- ⚡ Fun fact: I enjoy transforming complex problems into simple, user-friendly solutions.
 
 
 ## 🌐 Socials:
